@@ -39,7 +39,16 @@
       "esbuild",
       "lefthook",
       "sharp"
-    ]
+    ],
+    "overrides": {
+      "brace-expansion@^1": "^1.1.21",
+      "brace-expansion@^2": "^2.1.6",
+      "cross-spawn": "^7.1.1",
+      "esbuild": "^0.28.2",
+      "flatted": "^3.4.2",
+      "picomatch": "^4.0.4",
+      "proxy-addr": "^2.0.8"
+    }
   },
   "repository": {
     "type": "git",
@@ -53,19 +62,19 @@
   "author": "Felix Anhalt <felix@anhalt.dev>",
   "license": "MIT",
   "dependencies": {
-    "@figma/rest-api-spec": "^0.33.0",
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@figma/rest-api-spec": "^0.47.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "@types/yargs": "^17.0.33",
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "js-yaml": "^4.1.1",
     "remeda": "^2.20.1",
-    "sharp": "^0.34.3",
+    "sharp": "^0.35.5",
     "svg-path-bbox": "2.1.0",
-    "svgpath": "2.6.0",
+    "svgpath": "2.7.2",
     "yargs": "^17.7.2",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",
@@ -82,6 +91,7 @@
     "tsup": "^8.5.1",
     "tsx": "^4.21.0",
     "typescript": "^5.7.3",
+    "vite": "^7.3.8",
     "vitest": "^4.0.18"
   }
 }

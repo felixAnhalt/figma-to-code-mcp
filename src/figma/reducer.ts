@@ -139,8 +139,7 @@ export function buildNormalizedGraph(
 
       if (!definitions[componentId]) {
         const meta = componentMap[componentId] as
-          | { key?: string; name?: string; description?: string }
-          | undefined;
+          { key?: string; name?: string; description?: string } | undefined;
         const def: ComponentDefinition = {
           name: meta?.name ?? node.name ?? "Unknown Component",
         };

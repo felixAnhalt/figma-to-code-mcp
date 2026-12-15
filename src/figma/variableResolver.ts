@@ -13,9 +13,14 @@
  * 4. Handles nested variable aliases (variables referencing other variables)
  */
 
-import type { GetLocalVariablesResponse, VariableAlias, RGBA } from "@figma/rest-api-spec";
+import type {
+  GetLocalVariablesResponse,
+  RGBA,
+  VariableAlias,
+  VariableComposedColor,
+} from "@figma/rest-api-spec";
 
-export type VariableValue = boolean | number | string | RGBA;
+export type VariableValue = boolean | number | string | RGBA | VariableComposedColor;
 
 export interface VariableResolutionContext {
   /** Map of variable ID to resolved value */

@@ -157,8 +157,7 @@ export function parseVariantProps(variantName: string): Record<string, string> {
 
 export function extractFillColor(fills: unknown): string | undefined {
   const f = fills as
-    | Array<{ type?: string; color?: { r: number; g: number; b: number } }>
-    | undefined;
+    Array<{ type?: string; color?: { r: number; g: number; b: number } }> | undefined;
   if (!f || f.length === 0) return undefined;
   if (f[0].type !== "SOLID") return undefined;
   return colorToHex(f[0].color);
