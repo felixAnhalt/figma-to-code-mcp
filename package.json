@@ -65,7 +65,7 @@
     "svg-path-bbox": "2.1.0",
     "svgpath": "2.6.0",
     "yargs": "^17.7.2",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",
