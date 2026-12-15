@@ -47,6 +47,7 @@ export class FigmaService {
       const errorMessage = error instanceof Error ? error.message : String(error);
       throw new Error(
         `Failed to make request to Figma API endpoint '${endpoint}': ${errorMessage}`,
+        { cause: error },
       );
     }
   }
