@@ -40,12 +40,10 @@ export function transformComments(comments: FigmaComment[]): NodeCommentsMap {
     };
 
     if (sortedReplies.length > 0) {
-      commentObj.replies = sortedReplies.map(
-        (r): CommentReply => ({
-          message: r.message,
-          createdAt: r.created_at,
-        }),
-      );
+      commentObj.replies = sortedReplies.map((r): CommentReply => ({
+        message: r.message,
+        createdAt: r.created_at,
+      }));
     }
 
     if (parent.client_meta?.node_id) {
