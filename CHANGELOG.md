@@ -1,5 +1,15 @@
 # tmegit-figma-to-code-mcp
 
+## [0.30.1](https://github.com/felixAnhalt/figma-to-code-mcp/compare/v0.30.0...v0.30.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-env from 7.0.3 to 10.1.0 ([#68](https://github.com/felixAnhalt/figma-to-code-mcp/issues/68)) ([51e771b](https://github.com/felixAnhalt/figma-to-code-mcp/commit/51e771b69b09fb15b2aeac32b6e6f6e3b8792ae0))
+* **deps:** bump dotenv from 16.6.1 to 18.0.10 ([#70](https://github.com/felixAnhalt/figma-to-code-mcp/issues/70)) ([2aa450c](https://github.com/felixAnhalt/figma-to-code-mcp/commit/2aa450c9b9eb0567b088730a192c5f54e7535be8))
+* **deps:** bump js-yaml from 4.3.3 to 5.6.0 ([#71](https://github.com/felixAnhalt/figma-to-code-mcp/issues/71)) ([d5191fb](https://github.com/felixAnhalt/figma-to-code-mcp/commit/d5191fba407c3a27aafea8f1afb89f54614145fa))
+* **deps:** bump the npm-production-minor-and-patch group with 10 updates ([#64](https://github.com/felixAnhalt/figma-to-code-mcp/issues/64)) ([515565c](https://github.com/felixAnhalt/figma-to-code-mcp/commit/515565c82a908fd2e6683c4d6d0b2951fed69aa4))
+
 ## [0.30.0](https://github.com/felixAnhalt/figma-to-code-mcp/compare/v0.29.1...v0.30.0) (2026-10-29)
 
 
