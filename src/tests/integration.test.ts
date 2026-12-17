@@ -3,7 +3,7 @@ import { config } from "dotenv";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory";
 import { Client } from "@modelcontextprotocol/sdk/client/index";
 import { CallToolResultSchema } from "@modelcontextprotocol/sdk/types";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp";
 
 config();
