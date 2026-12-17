@@ -3,7 +3,7 @@ import type { FigmaService } from "~/services/figmaConnector";
 import { generateMCPResponse, extractTokens } from "~/figma";
 import { externalizeComponentSets } from "~/figma/mcp/componentSetFiles";
 import { externalizeRootFrames } from "~/figma/mcp/frameFiles";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { Logger, writeLogs } from "~/utils/logger";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

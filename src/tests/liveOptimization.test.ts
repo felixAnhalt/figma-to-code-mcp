@@ -8,7 +8,7 @@ import { CallToolResultSchema } from "@modelcontextprotocol/sdk/types";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp";
 import fs from "fs";
 import path from "path";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 
 config();
 
@@ -91,6 +91,7 @@ describe.skipIf(process.env.RUN_FIGMA_INTEGRATION !== "1")(
       } catch (error) {
         throw new Error(
           `Failed to fetch Figma file. Check that FIGMA_API_KEY and FIGMA_FILE_KEY are correct in .env file. Error: ${error}`,
+          { cause: error },
         );
       }
 
