@@ -1,7 +1,7 @@
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { externalizeComponentSets } from "~/figma/mcp/componentSetFiles";
 import type { ComponentSet, DesignTokens, MCPResponse, V3Node } from "~/figma/types";
